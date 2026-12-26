@@ -1,5 +1,7 @@
 # 马原刷题
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 基于《马克思主义基本原理概论》机考试题集制作的刷题工具，共 612 题（单选 379、多选 233），覆盖绪论与第一至七章。
 
 在线访问：https://xbhx123.github.io/mayuan-quiz/
